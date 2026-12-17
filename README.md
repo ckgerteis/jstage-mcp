@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20999898.svg)](https://doi.org/10.5281/zenodo.20999898)
 
+> **Retired.** This repository is no longer developed, and is archived read-only.
+> Its tools, under the same names and with the fixes made since v3.1.5, are in
+> [bibliograph-mcp](https://github.com/ckgerteis/bibliograph-mcp), one server for the
+> whole family. To load this source alone there, pass `--only jstage` (or set
+> `BIBLIOGRAPH_ONLY=jstage`). Releases up to v3.1.5 stay published and citable at
+> their Zenodo DOIs; cite the release you actually used.
+
 A FastMCP stdio server exposing the [J-STAGE WebAPI](https://www.jstage.jst.go.jp/static/pages/JstageServices/TAB3/-char/en) as three tools for use with Claude Desktop.
 
 ## What this is for
